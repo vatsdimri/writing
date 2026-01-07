@@ -1,0 +1,65 @@
+\documentclass[12pt]{article}
+\author{Vatsyayan Dimri}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath}
+\usepackage{relsize}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usepackage{neuralnetwork}
+\usepackage{xcolor}
+\usepackage{framed}
+\usepackage[most]{tcolorbox}
+\colorlet{shadecolor}{orange!15}
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=2 cm, % seperation between body and page edge from the top
+    bottom=2 cm, % seperation between\emph{\emph{•\emph{•}}} body and page edge from the bottom
+    left=2 cm, % seperation between body and page edge from the left
+    right=2 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+
+\title{ Probability Theory}
+% \author{vatdimri1995}
+% \date{July 2024}
+
+\begin{document}
+
+\maketitle
+
+\begin{shaded}
+\textbf{{\large  What will you Learn?}}
+\begin{enumerate}
+    % \item Set Theory: What are sets, subsets and set operations like Union, Intersection etc
+    \item Power Sets and Sample Space
+    \item Sigma Algebra ($\sigma$ - Algebra).
+    \item Probability Triples:  $(\Omega, \mathcal{F} , \bf P)$
+    \item Random Variables
+\end{enumerate}
+\end{shaded}
+
+\section{Introduction}
+This isn't your usual introduction to probability but it is a special introduction in which I am going to go over very mathematical foundation of probability theory.
+
+First thing to realize is that probability theory is a measure theory. What is a measure theory?
+In many practical situations we need to give a number to an object which is somehow said to measure certain property of that object. For example, Area of a enclosed surface is a measure of it's size. It is a number that we can ascribe to the surface, it also have some properties that usual probability theory has:
+\begin{equation}
+\text{Area}(A) + \text{Area}(B) = \text{Area}(A+B)  \text{\ \ if \ \ } A \cup B = \emptyset
+\end{equation}
+Probability also follows similar law:
+\begin{equation}
+\text{Prob}(A) + \text{Prob}(B) = \text{Prob}(A+B)  \text{\ \ if \ \ } A \cup B = \emptyset
+\end{equation}
+
+\section{Probability Triples: $(\Omega, \mathcal{F} , \textbf{P})$}
+\begin{enumerate}
+\item Sample Space ($\Omega$): This is called Sample space. It could be any set. In probability terms $\Omega$ represents all possible outcomes of a random experiment.
+\item Sigma Algebra field ($\mathcal{F}$): This is the sigma algebra or $\sigma$-field. It is a set of the subsets of $\Omega$, it contains $\Omega$ itself and the empty set $\emptyset$ and it is closed under the formation of complements, countable unions and countable intersections.
+\item Probability Measure ($\bf P$): It is a mapping from $\sigma$-Field $\mathcal{F}$ to $[0,1]$ with $\textbf{P}(\emptyset) = 0$, $\textbf{P}(\Omega) = 1$ and $\bf P$ is countably additive. 
+\end{enumerate}
+Together these three defines a probability space.
+
+
+
+\end{document}
